@@ -12,7 +12,7 @@ constructor_args:
   - max_dt_seconds: 0.100
 template_args: []
 required_hardware: []
-depends: [SimpleMotor]
+depends: [verdancy-org/SimpleMotor]
 === END MANIFEST === */
 // clang-format on
 
